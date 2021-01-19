@@ -1,5 +1,7 @@
 Check if antecedent ⇔ consequent (x ⇔ y). [:newspaper:] [:blue_book:]
 
+<br>
+
 ```java
 Boolean.eqv(x, y);
 // x: antecedent
@@ -22,11 +24,15 @@ Boolean.eqv(true, false);
 // false
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Boolean opeartors: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/Boolean.htm)
 - [Eqv operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/eqv-operator)
 
 [⇔]: https://en.wikipedia.org/wiki/Logical_biconditional
 [:newspaper:]: https://javaf.github.io/extra-boolean/io/github/javaf/Boolean.html#eqv(boolean,boolean)
-[:package:]: https://github.com/javaf/extra-boolean/wiki/eqv
+[:blue_book:]: https://github.com/javaf/extra-boolean/wiki/eqv
