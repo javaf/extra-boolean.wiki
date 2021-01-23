@@ -3,7 +3,7 @@ Check if odd no. of values are true. [:newspaper:] [:blue_book:]
 <br>
 
 ```java
-Boolean.xor[n](a, b, ...)
+Boolean.xor(a, b, ...)
 // a: a boolean value
 // b: another boolean value
 ```

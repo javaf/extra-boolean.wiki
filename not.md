@@ -3,17 +3,17 @@ Check if value is false. [:newspaper:] [:blue_book:]
 <br>
 
 ```java
-not a
+Boolean.not(a)
 // a: a boolean value
 ```
 
 ```java
 import io.github.javaf.*;
 
-not false
+Boolean.not(false);
 // true
 
-not true
+Boolean.not(true);
 // false
 ```
 

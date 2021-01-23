@@ -3,7 +3,7 @@ Check if antecedent ⇏ consequent (a ⇏ b). [:newspaper:] [:blue_book:]
 <br>
 
 ```java
-nimply a b
+Boolean.nimply(a, b);
 // a: antecedent
 // b: consequent
 ```
@@ -11,16 +11,16 @@ nimply a b
 ```java
 import io.github.javaf.*;
 
-nimply true false
+Boolean.nimply(true, false);
 // true
 
-nimply true true
+Boolean.nimply(true, true);
 // false
 
-nimply false true
+Boolean.nimply(false, true);
 // false
 
-nimply false false
+Boolean.nimply(false, false);
 // false
 ```
 

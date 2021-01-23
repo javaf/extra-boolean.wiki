@@ -3,23 +3,23 @@ Converts string to boolean. [:newspaper:] [:blue_book:]
 <br>
 
 ```java
-parse s
+Boolean.parse(s)
 // s: a string
 ```
 
 ```java
 import io.github.javaf.*;
 
-parse "not true"
+Boolean.parse("not true");
 // false
 
-parse "inactive"
+Boolean.parse("inactive");
 // false
 
-parse "not off"
+Boolean.parse("not off");
 // true
 
-parse "truthy"
+Boolean.parse("truthy");
 // true
 ```
 

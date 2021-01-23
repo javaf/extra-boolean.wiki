@@ -3,7 +3,7 @@ Check if all values are true. [:newspaper:] [:blue_book:]
 <br>
 
 ```java
-and[n] a b ...
+Boolean.and(a, b, ...)
 // a: a boolean value
 // b: another boolean value
 ```
@@ -11,16 +11,16 @@ and[n] a b ...
 ```java
 import io.github.javaf.*;
 
-and true true
+Boolean.and(true, true);
 // true
 
-and true false
+Boolean.and(true, false);
 // false
 
-and false true
+Boolean.and(false, true);
 // false
 
-and false false
+Boolean.and(false, false);
 // false
 ```
 

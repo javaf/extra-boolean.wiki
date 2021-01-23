@@ -4,7 +4,7 @@ Count no. of true values. [:newspaper:] [:blue_book:]
 <br>
 
 ```java
-count[n] a b ...
+Boolean.count(a, b, ...)
 // a: a boolean value
 // b: another boolean value
 ```
@@ -12,16 +12,16 @@ count[n] a b ...
 ```java
 import io.github.javaf.*;
 
-count true true
+Boolean.count(true, true);
 // 2
 
-count true false
+Boolean.count(true, false);
 // 1
 
-count false true
+Boolean.count(false, true);
 // 1
 
-count false false
+Boolean.count(false, false);
 // 0
 ```
 

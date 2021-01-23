@@ -3,7 +3,7 @@ Check if antecedent ⇒ consequent (x ⇒ y). [:newspaper:] [:blue_book:]
 <br>
 
 ```java
-imp a b
+Boolean.imp(a, b);
 // a: antecedent
 // b: consequent
 ```
@@ -11,16 +11,16 @@ imp a b
 ```java
 import io.github.javaf.*;
 
-imp false false
+Boolean.imp(false, false);
 // true
 
-imp false true
+Boolean.imp(false, true);
 // true
 
-imp true true
+Boolean.imp(true, true);
 // true
 
-imp true false
+Boolean.imp(true, false);
 // false
 ```
 

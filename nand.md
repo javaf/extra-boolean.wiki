@@ -3,7 +3,7 @@ Check if any value is false. [:newspaper:] [:blue_book:]
 <br>
 
 ```java
-nand[n] a b ...
+Boolean.nand(a, b, ...)
 // a: a boolean value
 // b: another boolean value
 ```
@@ -11,16 +11,16 @@ nand[n] a b ...
 ```java
 import io.github.javaf.*;
 
-nand true false
+Boolean.nand(true, false);
 // true
 
-nand false true
+Boolean.nand(false, true);
 // true
 
-nand false false
+Boolean.nand(false, false);
 // true
 
-nand true true
+Boolean.nand(true, true);
 // false
 ```
 

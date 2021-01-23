@@ -3,7 +3,7 @@ Check if antecedent ⇔ consequent (x ⇔ y). [:newspaper:] [:blue_book:]
 <br>
 
 ```java
-eqv a b
+Boolean.eqv(a, b);
 // a: antecedent
 // b: consequent
 ```
@@ -11,16 +11,16 @@ eqv a b
 ```java
 import io.github.javaf.*;
 
-eqv false false
+Boolean.eqv(false, false);
 // true
 
-eqv true true
+Boolean.eqv(true, true);
 // true
 
-eqv false true
+Boolean.eqv(false, true);
 // false
 
-eqv true false
+Boolean.eqv(true, false);
 // false
 ```
 

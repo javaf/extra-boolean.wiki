@@ -3,7 +3,7 @@ Check if any value is true. [:newspaper:] [:blue_book:]
 <br>
 
 ```java
-or[n] a b ...
+Boolean.or(a, b, ...);
 // a: a boolean value
 // b: another boolean value
 ```
@@ -11,16 +11,16 @@ or[n] a b ...
 ```java
 import io.github.javaf.*;
 
-or true true
+Boolean.or(true, true);
 // true
 
-or true false
+Boolean.or(true, false);
 // true
 
-or false true
+Boolean.or(false, true);
 // true
 
-or false false
+Boolean.or(false, false);
 // false
 ```
 

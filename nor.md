@@ -3,7 +3,7 @@ Check if all values are false. [:newspaper:] [:blue_book:]
 <br>
 
 ```java
-nor[n] a b ...
+Boolean.nor(a, b, ...)
 // a: a boolean value
 // b: another boolean value
 ```
@@ -11,16 +11,16 @@ nor[n] a b ...
 ```java
 import io.github.javaf.*;
 
-nor false false
+Boolean.nor(false, false);
 // true
 
-nor true true
+Boolean.nor(true, true);
 // false
 
-nor true false
+Boolean.nor(true, false);
 // false
 
-nor false true
+Boolean.nor(false, true);
 // false
 ```
 

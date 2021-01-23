@@ -3,7 +3,7 @@ Check if even no. of values are true. [:newspaper:] [:blue_book:]
 <br>
 
 ```java
-xnor[n] a b ...
+Boolean.xnor(a, b, ...)
 // a: a boolean value
 // b: another boolean value
 ```
@@ -11,16 +11,16 @@ xnor[n] a b ...
 ```java
 import io.github.javaf.*;
 
-xnor true true
+Boolean.xnor(true, true);
 // true
 
-xnor false false
+Boolean.xnor(false, false);
 // true
 
-xnor true false
+Boolean.xnor(true, false);
 // false
 
-xnor false true
+Boolean.xnor(false, true);
 // false
 ```
 
