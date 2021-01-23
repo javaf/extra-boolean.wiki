@@ -1,4 +1,5 @@
 Check if antecedent ⇔ consequent (x ⇔ y). [:newspaper:] [:blue_book:]
+> Similar: [imply], [eq].
 
 <br>
 
@@ -37,3 +38,6 @@ Boolean.eqv(true, false);
 
 [:newspaper:]: https://javaf.github.io/extra-boolean/io/github/javaf/Boolean.html#eqv(boolean,boolean)
 [:blue_book:]: https://github.com/javaf/extra-boolean/wiki/eqv
+
+[imply]: https://github.com/javaf/extra-boolean/wiki/imply
+[eq]: https://github.com/javaf/extra-boolean/wiki/eq

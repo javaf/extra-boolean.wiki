@@ -1,4 +1,6 @@
 Check if antecedent ⇒ consequent (x ⇒ y). [:newspaper:] [:blue_book:]
+> Similar: [imply], [nimply].<br>
+> Similar: [imply], [eq].
 
 <br>
 
@@ -37,3 +39,7 @@ Boolean.imp(true, false);
 
 [:newspaper:]: https://javaf.github.io/extra-boolean/io/github/javaf/Boolean.html#imp(boolean,boolean)
 [:blue_book:]: https://github.com/javaf/extra-boolean/wiki/imp
+
+[imply]: https://github.com/javaf/extra-boolean/wiki/imply
+[eq]: https://github.com/javaf/extra-boolean/wiki/eq
+[nimply]: https://github.com/javaf/extra-boolean/wiki/nimply

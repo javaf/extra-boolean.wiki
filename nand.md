@@ -1,4 +1,6 @@
 Check if any value is false. [:newspaper:] [:blue_book:]
+> Similar: [and], [nand].<br>
+> Similar: [and], [or], [not], [xor].
 
 <br>
 
@@ -36,3 +38,9 @@ Boolean.nand(true, true);
 
 [:newspaper:]: https://javaf.github.io/extra-boolean/io/github/javaf/Boolean.html#nand(boolean,boolean)
 [:blue_book:]: https://github.com/javaf/extra-boolean/wiki/nand
+
+[and]: https://github.com/javaf/extra-boolean/wiki/and
+[or]: https://github.com/javaf/extra-boolean/wiki/or
+[not]: https://github.com/javaf/extra-boolean/wiki/not
+[xor]: https://github.com/javaf/extra-boolean/wiki/xor
+[nand]: https://github.com/javaf/extra-boolean/wiki/nand

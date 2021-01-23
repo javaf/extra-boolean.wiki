@@ -1,4 +1,6 @@
 Check if odd no. of values are true. [:newspaper:] [:blue_book:]
+> Similar: [xor], [xnor].<br>
+> Similar: [and], [or], [not], [xor].
 
 <br>
 
@@ -37,3 +39,9 @@ Boolean.xor(false, false);
 
 [:newspaper:]: https://javaf.github.io/extra-boolean/io/github/javaf/Boolean.html#xor(boolean,boolean)
 [:blue_book:]: https://github.com/javaf/extra-boolean/wiki/xor
+
+[and]: https://github.com/javaf/extra-boolean/wiki/and
+[or]: https://github.com/javaf/extra-boolean/wiki/or
+[not]: https://github.com/javaf/extra-boolean/wiki/not
+[xor]: https://github.com/javaf/extra-boolean/wiki/xor
+[xnor]: https://github.com/javaf/extra-boolean/wiki/xnor

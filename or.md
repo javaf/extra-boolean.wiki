@@ -1,4 +1,6 @@
 Check if any value is true. [:newspaper:] [:blue_book:]
+> Similar: [or], [nor].<br>
+> Similar: [and], [or], [not], [xor].
 
 <br>
 
@@ -37,3 +39,9 @@ Boolean.or(false, false);
 
 [:newspaper:]: https://javaf.github.io/extra-boolean/io/github/javaf/Boolean.html#or(boolean,boolean)
 [:blue_book:]: https://github.com/javaf/extra-boolean/wiki/or
+
+[and]: https://github.com/javaf/extra-boolean/wiki/and
+[or]: https://github.com/javaf/extra-boolean/wiki/or
+[not]: https://github.com/javaf/extra-boolean/wiki/not
+[xor]: https://github.com/javaf/extra-boolean/wiki/xor
+[nor]: https://github.com/javaf/extra-boolean/wiki/nor

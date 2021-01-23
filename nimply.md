@@ -1,4 +1,6 @@
 Check if antecedent ⇏ consequent (a ⇏ b). [:newspaper:] [:blue_book:]
+> Similar: [imply], [nimply].<br>
+> Similar: [imply], [eq].
 
 <br>
 
@@ -36,3 +38,7 @@ Boolean.nimply(false, false);
 
 [:newspaper:]: https://javaf.github.io/extra-boolean/io/github/javaf/Boolean.html#nimply(boolean,boolean)
 [:blue_book:]: https://github.com/javaf/extra-boolean/wiki/nimply
+
+[imply]: https://github.com/javaf/extra-boolean/wiki/imply
+[eq]: https://github.com/javaf/extra-boolean/wiki/eq
+[nimply]: https://github.com/javaf/extra-boolean/wiki/nimply
