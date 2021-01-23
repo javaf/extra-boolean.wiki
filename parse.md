@@ -31,5 +31,5 @@ Boolean.parse("truthy");
 
 - [boolean: @thenativeweb](https://www.npmjs.com/package/boolean)
 
-[:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-boolean/latest/Boolean#parse
+[:newspaper:]: https://javaf.github.io/extra-boolean/io/github/javaf/Boolean.html#parse(java.lang.String)
 [:blue_book:]: https://github.com/javaf/extra-boolean/wiki/parse

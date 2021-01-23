@@ -28,5 +28,5 @@ Boolean.not(true);
 - [NOT gate](https://en.wikipedia.org/wiki/Inverter_(logic_gate))
 - [Logical negation](https://en.wikipedia.org/wiki/Logical_negation)
 
-[:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-boolean/latest/Boolean#not
+[:newspaper:]: https://javaf.github.io/extra-boolean/io/github/javaf/Boolean.html#not(boolean)
 [:blue_book:]: https://github.com/javaf/extra-boolean/wiki/not

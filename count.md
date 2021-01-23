@@ -36,5 +36,5 @@ Boolean.count(false, false);
 - [count-bits: @DenQ](https://www.npmjs.com/package/count-bits)
 - [popcnt32: @emilbayes](https://www.npmjs.com/package/popcnt32)
 
-[:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-boolean/latest/Boolean#count
+[:newspaper:]: https://javaf.github.io/extra-boolean/io/github/javaf/Boolean.html#count(boolean,boolean)
 [:blue_book:]: https://github.com/javaf/extra-boolean/wiki/count

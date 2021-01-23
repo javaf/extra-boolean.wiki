@@ -35,5 +35,5 @@ Boolean.or(false, false);
 - [OR gate](https://en.wikipedia.org/wiki/OR_gate)
 - [Logical disjunction](https://en.wikipedia.org/wiki/Logical_disjunction)
 
-[:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-boolean/latest/Boolean#or
+[:newspaper:]: https://javaf.github.io/extra-boolean/io/github/javaf/Boolean.html#or(boolean,boolean)
 [:blue_book:]: https://github.com/javaf/extra-boolean/wiki/or

@@ -34,5 +34,5 @@ Boolean.nor(false, true);
 - [Or operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/or-operator)
 - [NOR gate](https://en.wikipedia.org/wiki/NOR_gate)
 
-[:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-boolean/latest/Boolean#nor
+[:newspaper:]: https://javaf.github.io/extra-boolean/io/github/javaf/Boolean.html#nor(boolean,boolean)
 [:blue_book:]: https://github.com/javaf/extra-boolean/wiki/nor

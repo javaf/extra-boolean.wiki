@@ -35,5 +35,5 @@ Boolean.imply(true, false);
 - [IMPLY gate](https://en.wikipedia.org/wiki/IMPLY_gate)
 - [Material conditional](https://en.wikipedia.org/wiki/Material_conditional)
 
-[:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-boolean/latest/Boolean#imply
+[:newspaper:]: https://javaf.github.io/extra-boolean/io/github/javaf/Boolean.html#imply(boolean,boolean)
 [:blue_book:]: https://github.com/javaf/extra-boolean/wiki/imply

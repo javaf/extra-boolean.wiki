@@ -35,5 +35,5 @@ Boolean.and(false, false);
 - [AND gate](https://en.wikipedia.org/wiki/AND_gate)
 - [Logical conjunction](https://en.wikipedia.org/wiki/Logical_conjunction)
 
-[:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-boolean/latest/Boolean#and
+[:newspaper:]: https://javaf.github.io/extra-boolean/io/github/javaf/Boolean.html#and(boolean,boolean)
 [:blue_book:]: https://github.com/javaf/extra-boolean/wiki/and

@@ -34,5 +34,5 @@ Boolean.nand(true, true);
 - [And operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/and-operator)
 - [NAND gate](https://en.wikipedia.org/wiki/NAND_gate)
 
-[:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-boolean/latest/Boolean#nand
+[:newspaper:]: https://javaf.github.io/extra-boolean/io/github/javaf/Boolean.html#nand(boolean,boolean)
 [:blue_book:]: https://github.com/javaf/extra-boolean/wiki/nand

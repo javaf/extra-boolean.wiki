@@ -35,5 +35,5 @@ Boolean.eqv(true, false);
 - [Logical biconditional]: https://en.wikipedia.org/wiki/Logical_biconditional
 - [Logical equality](https://en.wikipedia.org/wiki/Logical_equality)
 
-[:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-boolean/latest/Boolean#eqv
+[:newspaper:]: https://javaf.github.io/extra-boolean/io/github/javaf/Boolean.html#eqv(boolean,boolean)
 [:blue_book:]: https://github.com/javaf/extra-boolean/wiki/eqv

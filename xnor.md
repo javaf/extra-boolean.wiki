@@ -34,5 +34,5 @@ Boolean.xnor(false, true);
 - [Xor operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/xor-operator)
 - [XNOR gate](https://en.wikipedia.org/wiki/XNOR_gate)
 
-[:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-boolean/latest/Boolean#xnor
+[:newspaper:]: https://javaf.github.io/extra-boolean/io/github/javaf/Boolean.html#xnor(boolean,boolean)
 [:blue_book:]: https://github.com/javaf/extra-boolean/wiki/xnor
