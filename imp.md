@@ -3,24 +3,24 @@ Check if antecedent ⇒ consequent (x ⇒ y). [:newspaper:] [:blue_book:]
 <br>
 
 ```java
-Boolean.imp(x, y);
-// x: antecedent
-// y: consequent
+imp a b
+// a: antecedent
+// b: consequent
 ```
 
 ```java
 import io.github.javaf.*;
 
-Boolean.imp(false, false);
+imp false false
 // true
 
-Boolean.imp(false, true);
+imp false true
 // true
 
-Boolean.imp(true, true);
+imp true true
 // true
 
-Boolean.imp(true, false);
+imp true false
 // false
 ```
 
@@ -32,7 +32,8 @@ Boolean.imp(true, false);
 
 - [Boolean opeartors: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/Boolean.htm)
 - [Imp operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/imp-operator)
+- [IMPLY gate](https://en.wikipedia.org/wiki/IMPLY_gate)
+- [Material conditional](https://en.wikipedia.org/wiki/Material_conditional)
 
-[⇒]: https://en.wikipedia.org/wiki/Material_conditional
-[:newspaper:]: https://javaf.github.io/extra-boolean/io/github/javaf/Boolean.html#imp(boolean,boolean)
+[:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-boolean/latest/Boolean#imp
 [:blue_book:]: https://github.com/javaf/extra-boolean/wiki/imp

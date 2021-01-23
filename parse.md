@@ -1,25 +1,25 @@
-Convert string to Boolean. [:newspaper:] [:blue_book:]
+Converts string to boolean. [:newspaper:] [:blue_book:]
 
 <br>
 
 ```java
-Boolean.parse(s);
+parse s
 // s: a string
 ```
 
 ```java
 import io.github.javaf.*;
 
-Boolean.parse('not true');
+parse "not true"
 // false
 
-Boolean.parse('inactive');
+parse "inactive"
 // false
 
-Boolean.parse('not off');
+parse "not off"
 // true
 
-Boolean.parse('truthy');
+parse "truthy"
 // true
 ```
 
@@ -31,5 +31,5 @@ Boolean.parse('truthy');
 
 - [boolean: @thenativeweb](https://www.npmjs.com/package/boolean)
 
-[:newspaper:]: https://javaf.github.io/extra-boolean/io/github/javaf/Boolean.html#parse(java.lang.String)
+[:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-boolean/latest/Boolean#parse
 [:blue_book:]: https://github.com/javaf/extra-boolean/wiki/parse

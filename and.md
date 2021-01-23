@@ -1,0 +1,39 @@
+Check if all values are true. [:newspaper:] [:blue_book:]
+
+<br>
+
+```java
+and[n] a b ...
+// a: a boolean value
+// b: another boolean value
+```
+
+```java
+import io.github.javaf.*;
+
+and true true
+// true
+
+and true false
+// false
+
+and false true
+// false
+
+and false false
+// false
+```
+
+<br>
+<br>
+
+
+## References
+
+- [Boolean opeartors: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/Boolean.htm)
+- [And operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/and-operator)
+- [AND gate](https://en.wikipedia.org/wiki/AND_gate)
+- [Logical conjunction](https://en.wikipedia.org/wiki/Logical_conjunction)
+
+[:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-boolean/latest/Boolean#and
+[:blue_book:]: https://github.com/javaf/extra-boolean/wiki/and

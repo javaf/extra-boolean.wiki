@@ -1,0 +1,32 @@
+Check if value is false. [:newspaper:] [:blue_book:]
+
+<br>
+
+```java
+not a
+// a: a boolean value
+```
+
+```java
+import io.github.javaf.*;
+
+not false
+// true
+
+not true
+// false
+```
+
+<br>
+<br>
+
+
+## References
+
+- [Boolean opeartors: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/Boolean.htm)
+- [Not operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/not-operator)
+- [NOT gate](https://en.wikipedia.org/wiki/Inverter_(logic_gate))
+- [Logical negation](https://en.wikipedia.org/wiki/Logical_negation)
+
+[:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-boolean/latest/Boolean#not
+[:blue_book:]: https://github.com/javaf/extra-boolean/wiki/not
