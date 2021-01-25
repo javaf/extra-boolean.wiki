@@ -18,11 +18,11 @@ Boolean.count(true, true);
 Boolean.count(true, false);
 // 1
 
-Boolean.count(false, true);
-// 1
+Boolean.count(true, true, true, false);
+// 3    ^    ^    ^
 
-Boolean.count(false, false);
-// 0
+Boolean.count(false, true, false, false);
+// 1          ^
 ```
 
 <br>

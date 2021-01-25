@@ -19,10 +19,10 @@ Boolean.and(true, true);
 Boolean.and(true, false);
 // false
 
-Boolean.and(false, true);
-// false
+Boolean.and(true, true, true, true);
+// true
 
-Boolean.and(false, false);
+Boolean.and(true, false, true, true);
 // false
 ```
 

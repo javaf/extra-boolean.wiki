@@ -10,17 +10,15 @@ Boolean.parse(s)
 ```java
 import io.github.javaf.*;
 
-Boolean.parse("not true");
-// false
-
-Boolean.parse("inactive");
-// false
-
+Boolean.parse("1");
+Boolean.parse("truthy");
 Boolean.parse("not off");
 // true
 
-Boolean.parse("truthy");
-// true
+Boolean.parse("not true");
+Boolean.parse("inactive");
+Boolean.parse("disabled");
+// false
 ```
 
 <br>

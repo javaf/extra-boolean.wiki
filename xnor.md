@@ -16,13 +16,13 @@ import io.github.javaf.*;
 Boolean.xnor(true, true);
 // true
 
-Boolean.xnor(false, false);
-// true
-
-Boolean.xnor(true, false);
+Boolean.xnor(false, true);
 // false
 
-Boolean.xnor(false, true);
+Boolean.xnor(true, true, false, false);
+// true
+
+Boolean.xnor(true, true, true, false);
 // false
 ```
 

@@ -16,13 +16,13 @@ import io.github.javaf.*;
 Boolean.xor(true, false);
 // true
 
-Boolean.xor(false, true);
-// true
-
 Boolean.xor(true, true);
 // false
 
-Boolean.xor(false, false);
+Boolean.xor(true, true, true, false);
+// true
+
+Boolean.xor(true, true, true, true);
 // false
 ```
 

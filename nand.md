@@ -16,13 +16,13 @@ import io.github.javaf.*;
 Boolean.nand(true, false);
 // true
 
-Boolean.nand(false, true);
-// true
-
-Boolean.nand(false, false);
-// true
-
 Boolean.nand(true, true);
+// false
+
+Boolean.nand(true, true, false, true);
+// true
+
+Boolean.nand(true, true, true, true);
 // false
 ```
 

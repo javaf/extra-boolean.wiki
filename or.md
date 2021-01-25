@@ -13,16 +13,16 @@ Boolean.or(a, b, ...);
 ```java
 import io.github.javaf.*;
 
-Boolean.or(true, true);
-// true
-
 Boolean.or(true, false);
 // true
 
-Boolean.or(false, true);
+Boolean.or(false, false);
+// false
+
+Boolean.or(false, true, false, true);
 // true
 
-Boolean.or(false, false);
+Boolean.or(false, false, false, false);
 // false
 ```
 

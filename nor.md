@@ -16,13 +16,13 @@ import io.github.javaf.*;
 Boolean.nor(false, false);
 // true
 
-Boolean.nor(true, true);
-// false
-
 Boolean.nor(true, false);
 // false
 
-Boolean.nor(false, true);
+Boolean.nor(false, false, false, false);
+// true
+
+Boolean.nor(false, false, true, false);
 // false
 ```
 
