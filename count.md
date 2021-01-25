@@ -19,10 +19,10 @@ Boolean.count(true, false);
 // 1
 
 Boolean.count(true, true, true, false);
-// 3    ^    ^    ^
+// 3           ^     ^     ^
 
 Boolean.count(false, true, false, false);
-// 1          ^
+// 1                  ^
 ```
 
 <br>
