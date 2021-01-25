@@ -5,8 +5,8 @@ Count no. of true values. [:newspaper:] [:blue_book:]
 
 ```java
 Boolean.count(a, b, ...)
-// a: a boolean value
-// b: another boolean value
+// a: 1st boolean
+// b: 2nd boolean
 ```
 
 ```java

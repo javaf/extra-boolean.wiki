@@ -6,8 +6,8 @@ Check if even no. of values are true. [:newspaper:] [:blue_book:]
 
 ```java
 Boolean.xnor(a, b, ...)
-// a: a boolean value
-// b: another boolean value
+// a: 1st boolean
+// b: 2nd boolean
 ```
 
 ```java

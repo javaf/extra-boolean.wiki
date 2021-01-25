@@ -5,7 +5,7 @@ Check if value is false. [:newspaper:] [:blue_book:]
 
 ```java
 Boolean.not(a)
-// a: a boolean value
+// a: a boolean
 ```
 
 ```java
