@@ -32,7 +32,7 @@ Boolean.and(true, false, true, true);
 
 ## References
 
-- [Boolean opeartors: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/Boolean.htm)
+- [Boolean operators: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/Boolean.htm)
 - [And operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/and-operator)
 - [AND gate](https://en.wikipedia.org/wiki/AND_gate)
 - [Logical conjunction](https://en.wikipedia.org/wiki/Logical_conjunction)

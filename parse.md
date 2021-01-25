@@ -28,6 +28,7 @@ Boolean.parse("disabled");
 ## References
 
 - [boolean: @thenativeweb](https://www.npmjs.com/package/boolean)
+- [normalize-bool: @watson](https://www.npmjs.com/package/normalize-bool)
 
 [:newspaper:]: https://javaf.github.io/extra-boolean/io/github/javaf/Boolean.html#parse(java.lang.String)
 [:blue_book:]: https://github.com/javaf/extra-boolean/wiki/parse

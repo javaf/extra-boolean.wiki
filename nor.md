@@ -32,7 +32,7 @@ Boolean.nor(false, false, true, false);
 
 ## References
 
-- [Boolean opeartors: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/Boolean.htm)
+- [Boolean operators: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/Boolean.htm)
 - [Or operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/or-operator)
 - [NOR gate](https://en.wikipedia.org/wiki/NOR_gate)
 
