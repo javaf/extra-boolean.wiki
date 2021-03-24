@@ -1,4 +1,4 @@
-Check if antecedent ⇔ consequent (a ⇔ b). [:newspaper:] [:blue_book:]
+Checks if antecedent ⇔ consequent (a ⇔ b). [:newspaper:] [:blue_book:]
 
 > Similar: [eq], [neq].<br>
 > Similar: [imply], [eq].
